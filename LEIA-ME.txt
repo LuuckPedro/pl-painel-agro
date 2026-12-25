@@ -1,0 +1,11 @@
+PL PAINEL AGRO — INTEGRAÇÃO DA TELA DE ACESSO
+
+Arquivos principais:
+- index.html: tela inicial com Entrar, Registre-se e Esqueci minha senha.
+- painel.html: dashboard original preservado.
+- public/assets/css/auth.css: estilos da tela de acesso.
+- public/assets/js/auth.js: alternância dos formulários e validações visuais.
+
+IMPORTANTE: esta entrega é somente a camada visual/front-end. Os formulários não autenticam, não cadastram usuários no MariaDB e não enviam e-mails. As mensagens deixam isso explícito. Não publique como autenticação de produção antes de implementar backend, hash de senha, sessões seguras, proteção CSRF, limitação de tentativas e tokens de recuperação com validade/uso único.
+
+O dashboard original foi mantido em painel.html e o link Sair retorna para index.html. Como ainda não existe backend de sessão, painel.html não está protegido contra acesso direto.
